@@ -1,0 +1,13 @@
+# macOS metadata
+.DS_Store
+
+# AutoCAD backup, autosave, and lock files
+*.bak
+*.sv$
+*.ac$
+*.dwl
+*.dwl2
+
+# Editor temporary files
+*~
+*.swp

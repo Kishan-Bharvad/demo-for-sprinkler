@@ -11,3 +11,9 @@
 # Editor temporary files
 *~
 *.swp
+
+# Local credentials and backups
+.env
+.env.*
+!.env.example
+.local-backups/
